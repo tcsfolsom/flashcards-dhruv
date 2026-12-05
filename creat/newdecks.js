@@ -63,7 +63,7 @@ if (deckname !== null){
             decknomore.value = "CONFIRM DELETE";
             deleteTimeout = setTimeout(() => {
                 decknomore.value = "DELETE?";
-            }, 3000);
+            }, 1953);
         }
         else {
             localStorage.removeItem(deckname);
@@ -71,6 +71,7 @@ if (deckname !== null){
             document.getElementById("main").innerHTML = "";
             document.getElementById("deck_name").value = "";
             decknomore.remove();
+            window.location.href='../index.html'
         }
     });
 };

@@ -6,7 +6,7 @@ for (i=0; i<= localStorage.length; i++){
     deckbouton.value = newkey;
     deckbouton.onclick = function(){
         if(deckbouton.value == newkey){
-            window.location.href='./cards/study.html?deck_name=' + newkey;
+            window.location.href='./cards/preview.html?deck_name=' + newkey;
         }
         else {
             window.location.href='./creat/newdeck.html?deck_name=' + newkey;

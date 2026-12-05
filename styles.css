@@ -47,6 +47,25 @@ input{
     font-size: larger;
 }
 
+.given{
+    padding: .5em;
+    margin: .5em auto;
+    background-color: grey;
+    border: .2em solid darkgrey;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 25em;
+    width: 42em;
+    font-size: larger;
+
+}
+
+.answer{
+    
+}
+
 .colum{
     display: flex;
     flex-direction: row;
